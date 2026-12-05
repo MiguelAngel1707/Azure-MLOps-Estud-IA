@@ -24,7 +24,7 @@ resource "azurerm_federated_identity_credential" "branch" {
   name                      = "github-${var.branch}"
   user_assigned_identity_id = azurerm_user_assigned_identity.github.id
   issuer                    = "https://token.actions.githubusercontent.com"
-  subject                   = "repo:${var.github_owner}/${var.github_repo}:ref:refs/heads/${var.branch}"
+  subject                   = "repo:${var.github_owner}@255919747/${var.github_repo}@1484982035:ref:refs/heads/${var.branch}"
   audience                  = ["api://AzureADTokenExchange"]
 }
 
