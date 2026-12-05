@@ -18,8 +18,8 @@ permissions:
   contents: read
 
 env:
-  AZURE_RESOURCE_GROUP: rg-mlops-taller
-  AZURE_ML_WORKSPACE: mlw-mlops-taller
+  AZURE_RESOURCE_GROUP: rg-mlops-miguel
+  AZURE_ML_WORKSPACE: mlw-mlops-miguel
 
 jobs:
   evaluate:

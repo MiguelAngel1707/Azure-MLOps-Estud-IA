@@ -22,7 +22,7 @@ fi
 # Hugging Face revisions are commit SHAs, not file hashes.
 REVISION="${REVISION:-cf991100d706c13c0a080c097134c05b7f436c45}"
 
-az configure --defaults group=rg-mlops-taller workspace=mlw-mlops-taller
+az configure --defaults group=rg-mlops-miguel workspace=mlw-mlops-miguel
 az ml workspace show -o table
 az ml compute show -n cpu-taller --query provisioning_state -o tsv
 
@@ -39,5 +39,5 @@ python "$root/scripts/register_model.py" \
   --model-version 1 \
   --local-dir "$root/models/lxyuan" \
   --subscription-id "$(az account show --query id -o tsv)" \
-  --resource-group rg-mlops-taller \
-  --workspace mlw-mlops-taller
+  --resource-group rg-mlops-miguel \
+  --workspace mlw-mlops-miguel
